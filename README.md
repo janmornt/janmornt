@@ -1,12 +1,5 @@
 <h1 align="center"><img src="./profile/spark.svg" width="32" alt=""> Hi, I’m BoomKhqii</h1>
 
-<p align="center"><strong>Study tools &nbsp; · &nbsp; Web apps &nbsp; · &nbsp; Unity games</strong></p>
-
-<p align="center">
-  I’m building <a href="https://github.com/BoomKhqii/PT">Rika</a> to transcribe lectures locally.<br>
-  Next, I want to use lecture slides to catch technical terms that Whisper mishears.
-</p>
-
 <p align="center">
   <a href="https://www.youtube.com/@janmornt"><img src="./profile/youtube.svg" alt="YouTube — @janmornt" width="128"></a>
   <a href="https://www.instagram.com/jayabouts/"><img src="./profile/instagram.svg" alt="Instagram — @jayabouts" width="140"></a>
