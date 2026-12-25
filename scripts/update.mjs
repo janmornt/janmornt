@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { activityAlt, activitySvg, escapeXml, languagesAlt, languagesSvg, summarize } from './stats.mjs';
 
-const owner = process.env.GITHUB_REPOSITORY_OWNER || 'BoomKhqii';
+const owner = process.env.GITHUB_REPOSITORY_OWNER || 'janmornt';
 const now = new Date();
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'profile-stats' };
 if (process.env.GITHUB_TOKEN) headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
@@ -33,8 +33,11 @@ const commits = [];
 for (const repo of repos) {
   // Filter by author time locally. A commit can be merged long after it was written.
   const path = '/repos/' + user + '/' + encodeURIComponent(repo.name) + '/commits';
-  const history = await list(path, { author: owner, sha: repo.default_branch });
-  for (const entry of history) commits.push(entry);
+  // The username filter can miss old commits after a rename. Account IDs stay stable.
+  const history = await list(path, { sha: repo.default_branch });
+  for (const entry of history) {
+    if (entry.author?.id === repo.owner.id) commits.push(entry);
+  }
 }
 const stats = summarize(repos, commits, now);
 const date = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
