@@ -1,10 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="404" height="200" viewBox="0 0 404 200" role="img" aria-label="11 public repositories by primary language — 4 C#, 2 HTML, 2 JavaScript, 1 Python, 1 TypeScript, 1 Unclassified." font-family="Arial, Helvetica, sans-serif">
 <title>11 public repositories by primary language — 4 C#, 2 HTML, 2 JavaScript, 1 Python, 1 TypeScript, 1 Unclassified.</title>
-<defs>
-  <linearGradient id="sapphire" x1="0" y1="1" x2=".12" y2="0">
-    <stop stop-color="#126998"/><stop offset=".53" stop-color="#138abb"/><stop offset="1" stop-color="#81d7f8"/>
-  </linearGradient>
-</defs>
 <rect x="4.75" y="4.75" width="394.5" height="190.5" rx="14" fill="#fcfcfd" stroke="#cdd5df" stroke-width="1.5"/>
 <text x="25" y="37" font-size="18" fill="#192a3b" font-weight="700" text-anchor="start">Primary languages</text>
 <path d="M93.57 61.02 A54 54 0 0 1 133.82 149.16" stroke="#126998" stroke-width="13" fill="none"/>

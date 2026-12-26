@@ -1,38 +1,37 @@
-// Snapshot authored commits on public, non-fork default branches in UTC.
-export function summarize(repos, commits, now) {
-  const year = now.getUTCFullYear();
+const dayMs = 86_400_000;
+
+export function summarize(repos, days, now) {
   const languages = new Map();
   for (const repo of repos) {
     const name = repo.language ?? 'Unclassified';
     languages.set(name, (languages.get(name) ?? 0) + 1);
   }
 
-  const seen = new Set();
-  const days = new Set();
-  const series = Array(12).fill(0);
-  for (const { sha, commit } of commits) {
-    const time = new Date(commit.author.date);
-    if (!sha || !Number.isFinite(time.getTime())) throw new Error('Invalid commit metadata');
-    if (seen.has(sha) || time.getUTCFullYear() !== year || time > now) continue;
-    seen.add(sha);
-    days.add(Math.floor(time.getTime() / 86_400_000));
-    series[time.getUTCMonth()]++;
-  }
-
-  let previous, streak = 0, best = 0;
-  for (const day of [...days].sort((a, b) => a - b)) {
-    streak = day === previous + 1 ? streak + 1 : 1;
-    best = Math.max(best, streak);
+  // Compare GitHub's date labels directly, independent of the runner's local time zone.
+  const today = Math.floor(now.getTime() / dayMs);
+  let contributions = 0, previous, current = null, longest = null;
+  for (const { date, contributionCount } of [...days].sort((a, b) => a.date.localeCompare(b.date))) {
+    const day = Date.parse(date) / dayMs;
+    if (!Number.isInteger(day) || new Date(day * dayMs).toISOString().slice(0, 10) !== date ||
+        day === previous || !Number.isSafeInteger(contributionCount) || contributionCount < 0) {
+      throw new Error('Invalid or duplicate contribution day');
+    }
     previous = day;
+    if (!contributionCount || day > today) continue;
+    contributions += contributionCount;
+    const start = current?.end === day - 1 ? current.start : day;
+    current = { start, end: day, length: day - start + 1 };
+    if (!longest || current.length > longest.length) longest = current;
   }
-  return { year, commits: seen.size, days: days.size, best, series, total: repos.length, languages };
+  // Today's square can still fill up. Only a completed empty day breaks a streak.
+  if (current && current.end < today - 1) current = null;
+  return { contributions, current, longest, total: repos.length, languages };
 }
 
 const ink = '#192a3b';
 const muted = '#44586a';
 const rose = '#b63256';
 const colors = ['#126998', '#81d7f8', rose, '#344d63', '#138abb', '#a9b8c6'];
-const months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const round = v => +v.toFixed(2);
 export const escapeXml = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;')
   .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -44,38 +43,41 @@ function text(x, y, value, size, color = ink, weight = 400, anchor = 'start') {
 function panel(title, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="404" height="200" viewBox="0 0 404 200" role="img" aria-label="${escapeXml(title)}" font-family="Arial, Helvetica, sans-serif">
 <title>${escapeXml(title)}</title>
-<defs>
-  <linearGradient id="sapphire" x1="0" y1="1" x2=".12" y2="0">
-    <stop stop-color="#126998"/><stop offset=".53" stop-color="#138abb"/><stop offset="1" stop-color="#81d7f8"/>
-  </linearGradient>
-</defs>
 <rect x="4.75" y="4.75" width="394.5" height="190.5" rx="14" fill="#fcfcfd" stroke="#cdd5df" stroke-width="1.5"/>
 ${body.join('\n')}
 </svg>\n`;
 }
 
-const plural = (n, word) => n + ' ' + word + (n === 1 ? '' : 's');
+const daysLabel = streak => (streak?.length ?? 0) + (streak?.length === 1 ? ' day' : ' days');
+const dates = new Intl.DateTimeFormat('en-GB', {
+  day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
+});
+
+function range(streak) {
+  return streak ? dates.formatRange(streak.start * dayMs, streak.end * dayMs).replace(/\s+/g, ' ') : '—';
+}
+
 export function activityAlt(s) {
-  return `${s.year} — ${plural(s.commits, 'commit')}, ${plural(s.days, 'active day')}, longest streak of ${plural(s.best, 'day')}.`;
+  return `Total contributions (all time): ${s.contributions.toLocaleString('en-US')}. ` +
+    `Current streak: ${daysLabel(s.current)}. Longest streak: ${daysLabel(s.longest)}.`;
 }
 
 export function activitySvg(s) {
   const body = [
-    text(25, 37, 'Commits in ' + s.year, 18, ink, 700),
-    text(378, 38, s.commits, 25, rose, 700, 'end'),
+    text(25, 37, 'Total contributions', 18, ink, 700),
+    text(25, 58, 'All time', 13, muted),
+    text(378, 49, s.contributions.toLocaleString('en-US'), 32, rose, 700, 'end'),
+    '<path d="M25 74H379 M202 90V173" stroke="#dbe3eb"/>',
+    `<path transform="translate(40 89) scale(.84)" fill="${rose}" d="M12 1C14 8 4 9 4 16a8 8 0 0 0 16 0c0-4-2-7-4-9 0 3-1 4-2 5C16 7 14 3 12 1Z"/>`,
+    '<path transform="translate(40 89) scale(.84)" fill="#fcfcfd" d="M12 13c0 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-4-3-6Z"/>',
+    `<path transform="translate(226 90) scale(.82)" stroke="${colors[0]}" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" d="M6 3h12v6a6 6 0 0 1-12 0ZM6 5H2v2a5 5 0 0 0 5 5M18 5h4v2a5 5 0 0 1-5 5M12 15v6M8 21h8"/>`,
   ];
-  const max = Math.max(1, ...s.series);
-  s.series.forEach((count, i) => {
-    const x = 39.5 + 29.5 * i;
-    const height = Math.max(2, round(67 * count / max));
-    body.push(`<rect x="${x - 8.5}" y="55" width="17" height="67" rx="3.5" fill="#e7eff5"/>`);
-    if (count) body.push(`<rect x="${x - 8.5}" y="${round(122 - height)}" width="17" height="${height}" rx="3.5" fill="url(#sapphire)"/>`);
-    body.push(text(x, 140, months[i], 11.2, muted, 500, 'middle'));
-  });
-  body.push('<path d="M25 153H379" stroke="#dbe3eb"/>',
-    text(25, 178, plural(s.days, 'active day'), 13.5, muted),
-    text(379, 178, 'Longest streak of ' + plural(s.best, 'day'), 13.5, muted, 400, 'end'));
-  return panel(activityAlt(s) + ' ' + s.series.map((n, i) => months[i] + ' ' + n).join(', '), body);
+  for (const [x, label, streak] of [[108, 'Current streak', s.current], [296, 'Longest streak', s.longest]]) {
+    body.push(text(x + 12, 104, label, 14.5, ink, 700, 'middle'),
+      text(x, 142, daysLabel(streak), 27, colors[0], 700, 'middle'),
+      text(x, 168, range(streak), 13, muted, 400, 'middle'));
+  }
+  return panel(activityAlt(s), body);
 }
 
 function ranked(s) {
