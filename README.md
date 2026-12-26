@@ -1,4 +1,4 @@
-<h1 align="center"><img src="./profile/spark.svg" width="32" alt=""> Hi, I’m janmornt</h1>
+<p align="center"><img src="./profile/greeting.svg" width="100%" alt="Hi, I’m Aeijaei"></p>
 
 <p align="center">
   <a href="https://www.youtube.com/@janmornt"><img src="./profile/youtube.svg" alt="YouTube — @janmornt" width="128"></a>
