@@ -16,9 +16,9 @@
 
 <!-- stats:start -->
 <p align="center">
-  <a href="https://github.com/janmornt?tab=overview"><img src="./profile/activity.svg" width="392" alt="2026 — 127 commits, 65 active days, longest streak of 9 days."></a>
-  <a href="https://github.com/janmornt?tab=repositories"><img src="./profile/languages.svg" width="392" alt="10 public repositories by primary language — 4 C#, 2 JavaScript, 1 HTML, 1 Python, 1 TypeScript, 1 Unclassified."></a>
+  <a href="https://github.com/janmornt?tab=overview"><img src="./profile/activity.svg" width="392" alt="2026 — 130 commits, 65 active days, longest streak of 9 days."></a>
+  <a href="https://github.com/janmornt?tab=repositories"><img src="./profile/languages.svg" width="392" alt="11 public repositories by primary language — 4 C#, 2 HTML, 2 JavaScript, 1 Python, 1 TypeScript, 1 Unclassified."></a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/janmornt/janmornt/actions/workflows/profile-stats.yml">Updated 25 Dec 2026</a> &nbsp; · &nbsp; Public, non-fork repositories &nbsp; · &nbsp; Commits on default branches (UTC)</sub></p>
+<p align="center"><sub><a href="https://github.com/janmornt/janmornt/actions/workflows/profile-stats.yml">Updated 26 Dec 2026</a> &nbsp; · &nbsp; Public, non-fork repositories &nbsp; · &nbsp; Commits on default branches (UTC)</sub></p>
 <!-- stats:end -->
