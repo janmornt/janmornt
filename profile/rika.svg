@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="404" height="216" viewBox="0 0 404 216" role="img" aria-label="Rika — Transcribes speech right on your desktop. Python   ·   FastAPI   ·   Whisper" font-family="Arial, Helvetica, sans-serif">
-<title>Rika — Transcribes speech right on your desktop. Python   ·   FastAPI   ·   Whisper</title>
-<defs><clipPath id="edge"><rect x="4" y="4" width="396" height="208" rx="14"/></clipPath></defs>
-<g clip-path="url(#edge)"><rect width="404" height="216" fill="#fcfcfd"/><rect y="3" width="404" height="96" fill="#0c1927"/><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="290" viewBox="0 0 404 290" role="img" aria-label="Rika / PT — Desktop transcription prototype — I built a Windows app that transcribes speech locally with Whisper. After a restart, it recovers saved transcripts from interrupted meetings. — Python   ·   FastAPI   ·   Whisper   ·   Tkinter" font-family="Arial, Helvetica, sans-serif">
+<title>Rika / PT — Desktop transcription prototype — I built a Windows app that transcribes speech locally with Whisper. After a restart, it recovers saved transcripts from interrupted meetings. — Python   ·   FastAPI   ·   Whisper   ·   Tkinter</title>
+<defs><clipPath id="edge"><rect x="4" y="4" width="396" height="282" rx="14"/></clipPath></defs>
+<g clip-path="url(#edge)"><rect width="404" height="290" fill="#fcfcfd"/><rect y="3" width="404" height="96" fill="#0c1927"/><defs>
  <radialGradient id="sun"><stop stop-color="#138cbe" stop-opacity=".45"/><stop offset="1" stop-color="#0c1927" stop-opacity="0"/></radialGradient>
  <linearGradient id="ice"><stop stop-color="#359ad9"/><stop offset=".23" stop-color="#78deff"/><stop offset=".44" stop-color="#d9fcff"/><stop offset=".67" stop-color="#4fbff2"/><stop offset="1" stop-color="#17628c"/></linearGradient>
  <linearGradient id="wire"><stop stop-color="#50809b"/><stop offset=".23" stop-color="#b3d3e9"/><stop offset=".48" stop-color="#f8ffff"/><stop offset=".64" stop-color="#9fb0c3"/><stop offset=".8" stop-color="#effeff"/><stop offset="1" stop-color="#6ec7f3"/></linearGradient>
@@ -45,9 +45,13 @@
 <path d="M2 59.84 5 60.21 8 60.56 11 60.86 14 61.13 17 61.36 20 61.54 23 61.67 26 61.76 29 61.79 32 61.77 35 61.71 38 61.59 41 61.41 44 61.17 47 60.86 50 60.47 53 59.99 56 59.41 59 58.7 62 57.87 65 56.9 68 55.78 71 54.52 74 53.13 77 51.61 80 50 83 48.35 86 46.69 89 45.09 92 43.62 95 42.35 98 41.36 101 40.72 104 40.5 107 40.74 110 41.5 113 42.78 116 44.59 119 46.89 122 49.64 125 52.75 128 56.12 131 59.63 134 63.14 137 66.52 140 69.62 143 72.31 146 74.48 149 76.02 152 76.87 155 76.99 158 76.38 161 75.07 164 73.11 167 70.6 170 67.65 173 64.39 176 60.95 179 57.49 182 54.14 185 51.01 188 48.21 191 45.82 194 43.89 197 42.45 200 41.5 203 41.03 206 40.98 209 41.32 212 41.97 215 42.88 218 43.98 221 45.22 224 46.55 227 47.94 230 49.36 233 50.81 236 52.27 239 53.75 242 55.25 245 56.79 248 58.35 251 59.93 254 61.52 257 63.08 260 64.58 263 65.97 266 67.2 269 68.23 272 68.98 275 69.43 278 69.52 281 69.24 284 68.57 287 67.52 290 66.11 293 64.38 296 62.39 299 60.21 302 57.91 305 55.57 308 53.28 311 51.12 314 49.17 317 47.47 320 46.09 323 45.05 326 44.37 329 44.05 332 44.08 335 44.43 338 45.06 341 45.93 344 46.98 347 48.17 350 49.44 353 50.74 356 52.03 359 53.26 362 54.42 365 55.48 368 56.42 371 57.24 374 57.93 377 58.51 380 58.99 383 59.36 386 59.65 389 59.87 392 60.04 395 60.16 398 60.24 401 60.29 404 60.32" fill="none" stroke="url(#ruby)" stroke-width="1.36" opacity="0.97"/>
 </svg>
  <path d="M4 99H400" stroke="#aac5d1" stroke-opacity=".38"/>
- <text x="25" y="134" text-anchor="start" font-weight="700" font-size="24" letter-spacing="-0.6" fill="#192a3b">Rika</text>
+ <text x="25" y="134" text-anchor="start" font-weight="700" font-size="24" letter-spacing="-0.6" fill="#192a3b">Rika / PT</text>
  <path d="M363 135l13-13m-12 0h12v12" stroke="#126998" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2.2"/>
- <text x="25" y="159" text-anchor="start" font-weight="400" font-size="15" letter-spacing="0" fill="#405568">Transcribes speech right on your desktop.</text>
- <text x="25" y="190" text-anchor="start" font-weight="600" font-size="13" letter-spacing="0.06" fill="#126998">Python   ·   FastAPI   ·   Whisper</text></g>
-<rect x="4.5" y="4.5" width="395" height="207" rx="13.5" fill="none" stroke="#cdd5df"/>
+ <text x="25" y="157" text-anchor="start" font-weight="600" font-size="14" letter-spacing="0" fill="#126998">Desktop transcription prototype</text>
+ <text x="25" y="185" text-anchor="start" font-weight="400" font-size="15.5" letter-spacing="0" fill="#405568">I built a Windows app that transcribes speech</text>
+<text x="25" y="206" text-anchor="start" font-weight="400" font-size="15.5" letter-spacing="0" fill="#405568">locally with Whisper. After a restart, it recovers</text>
+<text x="25" y="227" text-anchor="start" font-weight="400" font-size="15.5" letter-spacing="0" fill="#405568">saved transcripts from interrupted meetings.</text>
+ <path d="M25 244H379" stroke="#dbe2e9"/>
+ <text x="25" y="268" text-anchor="start" font-weight="600" font-size="13.4" letter-spacing="0.06" fill="#192a3b">Python   ·   FastAPI   ·   Whisper   ·   Tkinter</text></g>
+<rect x="4.5" y="4.5" width="395" height="281" rx="13.5" fill="none" stroke="#cdd5df" stroke-width="1.3"/>
 </svg>

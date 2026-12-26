@@ -1,19 +1,31 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/greeting-dark.svg"><img src="./profile/greeting.svg" width="100%" alt="Hi, I’m Aeijaei"></picture></p>
 
 <p align="center">
+  <strong>Computer&nbsp;Science @&nbsp;Western&nbsp;Sydney&nbsp;University</strong> · AI&nbsp;major<br>
+  International student from the Philippines<br>
+  Building&nbsp;services · Solving&nbsp;problems · Documenting&nbsp;my&nbsp;journey
+</p>
+
+<hr>
+
+<p align="center">
   <a href="https://janmornt.github.io/" title="Portfolio and blog · janmornt.github.io"><img src="./profile/website.svg" alt="Website — janmornt.github.io" width="120"></a>
   <a href="https://www.instagram.com/jayabouts/" title="Instagram · @jayabouts"><img src="./profile/instagram.svg" alt="Instagram — @jayabouts" width="140"></a>
   <a href="https://www.youtube.com/@janmornt"><img src="./profile/youtube.svg" alt="YouTube — @janmornt" width="128"></a>
 </p>
 
-<h2><img src="./profile/accent.svg" alt="" width="5" height="20"> Featured projects</h2>
+<hr>
+
+<h3><img src="./profile/accent.svg" alt="" width="5" height="20"> Featured repositories</h3>
 
 <p align="center">
-  <a href="https://github.com/janmornt/PT"><img src="./profile/rika.svg" width="392" alt="Rika — Local speech transcription for the desktop. Python, FastAPI and Whisper."></a>
-  <a href="https://github.com/janmornt/Kool-Ref-Inventory-System"><img src="./profile/kool-ref.svg" width="392" alt="Kool Ref — Tracks incoming stock and delivery receipts. C#, ASP.NET Core and Razor Pages."></a>
+  <a href="https://github.com/janmornt/Kool-Ref-Inventory-System"><img src="./profile/kool-ref.svg" width="392" alt="Kool Ref — Inventory and service management. I built a web app that links service reports to delivery receipts so staff can see who worked on a job and what was delivered. C#, ASP.NET Core, Razor Pages and SQL Server."></a>
+  <a href="https://github.com/janmornt/PT"><img src="./profile/rika.svg" width="392" alt="Rika / PT — I built a Windows desktop prototype that transcribes speech locally with Whisper. After a restart, it recovers saved transcripts from interrupted meetings. Python, FastAPI, Whisper and Tkinter."></a>
 </p>
 
-<h2><img src="./profile/accent.svg" alt="" width="5" height="20"> GitHub stats</h2>
+<hr>
+
+<h3><img src="./profile/accent.svg" alt="" width="5" height="20"> GitHub stats</h3>
 
 <!-- stats:start -->
 <p align="center">
