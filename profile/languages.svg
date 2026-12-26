@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="404" height="200" viewBox="0 0 404 200" role="img" aria-label="11 public repositories by primary language — 4 C#, 2 HTML, 2 JavaScript, 1 Python, 1 TypeScript, 1 Unclassified." font-family="Arial, Helvetica, sans-serif">
 <title>11 public repositories by primary language — 4 C#, 2 HTML, 2 JavaScript, 1 Python, 1 TypeScript, 1 Unclassified.</title>
 <defs>
-  <linearGradient id="aura" x1="0" y1="1" x2=".12" y2="0">
-    <stop stop-color="#83d7ff"/><stop offset=".67" stop-color="#8874f3"/><stop offset="1" stop-color="#e18bef"/>
+  <linearGradient id="sapphire" x1="0" y1="1" x2=".12" y2="0">
+    <stop stop-color="#126998"/><stop offset=".53" stop-color="#138abb"/><stop offset="1" stop-color="#81d7f8"/>
   </linearGradient>
 </defs>
-<rect x="4.75" y="4.75" width="394.5" height="190.5" rx="14" fill="#fff" stroke="#c5dbfa" stroke-width="1.5"/>
-<text x="25" y="37" font-size="18" fill="#151e40" font-weight="700" text-anchor="start">Primary languages</text>
-<path d="M93.57 61.02 A54 54 0 0 1 133.82 149.16" stroke="#9861f7" stroke-width="13" fill="none"/>
-<circle cx="192" cy="57.25" r="4.6" fill="#9861f7"/>
-<text x="205" y="61.75" font-size="13.8" fill="#445277" font-weight="400" text-anchor="start">C#</text>
-<text x="375" y="61.75" font-size="14" fill="#151e40" font-weight="700" text-anchor="end">4</text>
-<path d="M131.77 151.53 A54 54 0 0 1 78.3 167.23" stroke="#51bcf4" stroke-width="13" fill="none"/>
-<circle cx="192" cy="80.15" r="4.6" fill="#51bcf4"/>
-<text x="205" y="84.65" font-size="13.8" fill="#445277" font-weight="400" text-anchor="start">HTML</text>
-<text x="375" y="84.65" font-size="14" fill="#151e40" font-weight="700" text-anchor="end">2</text>
-<path d="M75.29 166.35 A54 54 0 0 1 38.79 124.23" stroke="#ef78cd" stroke-width="13" fill="none"/>
-<circle cx="192" cy="103.05" r="4.6" fill="#ef78cd"/>
-<text x="205" y="107.55" font-size="13.8" fill="#445277" font-weight="400" text-anchor="start">JavaScript</text>
-<text x="375" y="107.55" font-size="14" fill="#151e40" font-weight="700" text-anchor="end">2</text>
-<path d="M38.35 121.13 A54 54 0 0 1 42.25 94" stroke="#6285ed" stroke-width="13" fill="none"/>
-<circle cx="192" cy="125.95" r="4.6" fill="#6285ed"/>
-<text x="205" y="130.45" font-size="13.8" fill="#445277" font-weight="400" text-anchor="start">Python</text>
-<text x="375" y="130.45" font-size="14" fill="#151e40" font-weight="700" text-anchor="end">1</text>
-<path d="M43.55 91.15 A54 54 0 0 1 61.5 70.44" stroke="#56d7de" stroke-width="13" fill="none"/>
-<circle cx="192" cy="148.85" r="4.6" fill="#56d7de"/>
-<text x="205" y="153.35" font-size="13.8" fill="#445277" font-weight="400" text-anchor="start">TypeScript</text>
-<text x="375" y="153.35" font-size="14" fill="#151e40" font-weight="700" text-anchor="end">1</text>
-<path d="M64.13 68.74 A54 54 0 0 1 90.43 61.02" stroke="#a9b6d2" stroke-width="13" fill="none"/>
-<circle cx="192" cy="171.75" r="4.6" fill="#a9b6d2"/>
-<text x="205" y="176.25" font-size="13.8" fill="#445277" font-weight="400" text-anchor="start">Unclassified</text>
-<text x="375" y="176.25" font-size="14" fill="#151e40" font-weight="700" text-anchor="end">1</text>
-<text x="92" y="117" font-size="27" fill="#151e40" font-weight="700" text-anchor="middle">11</text>
-<text x="92" y="133" font-size="11.5" fill="#445277" font-weight="400" text-anchor="middle">public repos</text>
+<rect x="4.75" y="4.75" width="394.5" height="190.5" rx="14" fill="#fcfcfd" stroke="#cdd5df" stroke-width="1.5"/>
+<text x="25" y="37" font-size="18" fill="#192a3b" font-weight="700" text-anchor="start">Primary languages</text>
+<path d="M93.57 61.02 A54 54 0 0 1 133.82 149.16" stroke="#126998" stroke-width="13" fill="none"/>
+<circle cx="192" cy="57.25" r="4.6" fill="#126998"/>
+<text x="205" y="61.75" font-size="13.8" fill="#44586a" font-weight="400" text-anchor="start">C#</text>
+<text x="375" y="61.75" font-size="14" fill="#192a3b" font-weight="700" text-anchor="end">4</text>
+<path d="M131.77 151.53 A54 54 0 0 1 78.3 167.23" stroke="#81d7f8" stroke-width="13" fill="none"/>
+<circle cx="192" cy="80.15" r="4.6" fill="#81d7f8"/>
+<text x="205" y="84.65" font-size="13.8" fill="#44586a" font-weight="400" text-anchor="start">HTML</text>
+<text x="375" y="84.65" font-size="14" fill="#192a3b" font-weight="700" text-anchor="end">2</text>
+<path d="M75.29 166.35 A54 54 0 0 1 38.79 124.23" stroke="#b63256" stroke-width="13" fill="none"/>
+<circle cx="192" cy="103.05" r="4.6" fill="#b63256"/>
+<text x="205" y="107.55" font-size="13.8" fill="#44586a" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="375" y="107.55" font-size="14" fill="#192a3b" font-weight="700" text-anchor="end">2</text>
+<path d="M38.35 121.13 A54 54 0 0 1 42.25 94" stroke="#344d63" stroke-width="13" fill="none"/>
+<circle cx="192" cy="125.95" r="4.6" fill="#344d63"/>
+<text x="205" y="130.45" font-size="13.8" fill="#44586a" font-weight="400" text-anchor="start">Python</text>
+<text x="375" y="130.45" font-size="14" fill="#192a3b" font-weight="700" text-anchor="end">1</text>
+<path d="M43.55 91.15 A54 54 0 0 1 61.5 70.44" stroke="#138abb" stroke-width="13" fill="none"/>
+<circle cx="192" cy="148.85" r="4.6" fill="#138abb"/>
+<text x="205" y="153.35" font-size="13.8" fill="#44586a" font-weight="400" text-anchor="start">TypeScript</text>
+<text x="375" y="153.35" font-size="14" fill="#192a3b" font-weight="700" text-anchor="end">1</text>
+<path d="M64.13 68.74 A54 54 0 0 1 90.43 61.02" stroke="#a9b8c6" stroke-width="13" fill="none"/>
+<circle cx="192" cy="171.75" r="4.6" fill="#a9b8c6"/>
+<text x="205" y="176.25" font-size="13.8" fill="#44586a" font-weight="400" text-anchor="start">Unclassified</text>
+<text x="375" y="176.25" font-size="14" fill="#192a3b" font-weight="700" text-anchor="end">1</text>
+<text x="92" y="117" font-size="27" fill="#192a3b" font-weight="700" text-anchor="middle">11</text>
+<text x="92" y="133" font-size="11.5" fill="#44586a" font-weight="400" text-anchor="middle">public repos</text>
 </svg>

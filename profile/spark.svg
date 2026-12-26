@@ -1,4 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34" role="img" aria-label="" font-family="Arial, Helvetica, sans-serif">
 <title></title>
-<defs><linearGradient id="shine" x1=".2" x2=".8" y1="0" y2="1"><stop stop-color="#ee84ea"/><stop offset=".48" stop-color="#a47af5"/><stop offset="1" stop-color="#68d8ff"/></linearGradient></defs><path d="M14 3Q16 17 28 18.5Q16 20 14 34Q12 20 0 18.5Q12 17 14 3Z" fill="url(#shine)"/><path d="M27 0Q27.8 6 34 7Q28 8 27 14Q26 8 20 7Q26 6 27 0Z" fill="#70ceff"/>
+<defs><linearGradient id="shine" x1=".2" x2=".8" y1="0" y2="1"><stop stop-color="#e9f9ff"/><stop offset=".48" stop-color="#64cefa"/><stop offset="1" stop-color="#1178bc"/></linearGradient></defs><path d="M14 3Q16 17 28 18.5Q16 20 14 34Q12 20 0 18.5Q12 17 14 3Z" fill="url(#shine)"/><path d="M27 0Q27.8 6 34 7Q28 8 27 14Q26 8 20 7Q26 6 27 0Z" fill="#dc4563"/>
 </svg>

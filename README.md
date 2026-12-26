@@ -1,4 +1,4 @@
-<p align="center"><img src="./profile/greeting.svg" width="100%" alt="Hi, I’m Aeijaei"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/greeting-dark.svg"><img src="./profile/greeting.svg" width="100%" alt="Hi, I’m Aeijaei"></picture></p>
 
 <p align="center">
   <a href="https://www.youtube.com/@janmornt"><img src="./profile/youtube.svg" alt="YouTube — @janmornt" width="128"></a>
