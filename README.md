@@ -31,7 +31,7 @@
 <!-- stats:start -->
 <p align="center">
   <a href="https://github.com/janmornt?tab=repositories"><img src="./profile/languages.svg" width="392" alt="11 public repositories by primary language — 4 C#, 2 HTML, 2 JavaScript, 1 Python, 1 TypeScript, 1 Unclassified."></a>
-  <a href="https://github.com/janmornt?tab=overview"><img src="./profile/activity.svg" width="392" alt="Total contributions (all time): 788. Current streak: 3 days. Longest streak: 56 days."></a>
+  <a href="https://github.com/janmornt?tab=overview"><img src="./profile/activity.svg" width="392" alt="Total contributions (all time): 789. Current streak: 3 days. Longest streak: 56 days."></a>
 </p>
 
 <p align="center"><sub><a href="https://github.com/janmornt/janmornt/actions/workflows/profile-stats.yml">Updated 26 Dec 2026</a> &nbsp; · &nbsp; Public, non-fork repositories &nbsp; · &nbsp; GitHub contribution calendar (UTC)</sub></p>
