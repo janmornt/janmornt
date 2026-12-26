@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://janmornt.github.io/" title="Portfolio and blog · janmornt.github.io"><img src="./profile/website.svg" alt="Website — janmornt.github.io" width="120"></a>
   <a href="https://www.instagram.com/jayabouts/" title="Instagram · @jayabouts"><img src="./profile/instagram.svg" alt="Instagram — @jayabouts" width="140"></a>
+  <a href="https://www.linkedin.com/in/aeijaei-raeiy-d-b1935b384/" title="LinkedIn"><img src="./profile/linkedin.svg" alt="LinkedIn" width="128"></a>
   <a href="https://www.youtube.com/@janmornt"><img src="./profile/youtube.svg" alt="YouTube — @janmornt" width="128"></a>
 </p>
 
