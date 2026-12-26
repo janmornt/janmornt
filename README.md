@@ -1,8 +1,9 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/greeting-dark.svg"><img src="./profile/greeting.svg" width="100%" alt="Hi, I’m Aeijaei"></picture></p>
 
 <p align="center">
+  <a href="https://janmornt.github.io/" title="Portfolio and blog · janmornt.github.io"><img src="./profile/website.svg" alt="Website — janmornt.github.io" width="120"></a>
+  <a href="https://www.instagram.com/jayabouts/" title="Instagram · @jayabouts"><img src="./profile/instagram.svg" alt="Instagram — @jayabouts" width="140"></a>
   <a href="https://www.youtube.com/@janmornt"><img src="./profile/youtube.svg" alt="YouTube — @janmornt" width="128"></a>
-  <a href="https://www.instagram.com/jayabouts/"><img src="./profile/instagram.svg" alt="Instagram — @jayabouts" width="140"></a>
 </p>
 
 <h2><img src="./profile/accent.svg" alt="" width="5" height="20"> Featured projects</h2>
