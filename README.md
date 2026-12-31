@@ -34,5 +34,5 @@
   <a href="https://github.com/janmornt?tab=overview"><img src="./profile/activity.svg" width="392" alt="Total contributions (all time): 806. Current streak: 7 days. Longest streak: 56 days."></a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/janmornt/janmornt/actions/workflows/profile-stats.yml">Updated 30 Dec 2026</a> &nbsp; · &nbsp; Public, non-fork repositories &nbsp; · &nbsp; GitHub contribution calendar (UTC)</sub></p>
+<p align="center"><sub><a href="https://github.com/janmornt/janmornt/actions/workflows/profile-stats.yml">Updated 31 Dec 2026</a> &nbsp; · &nbsp; Public, non-fork repositories &nbsp; · &nbsp; GitHub contribution calendar (UTC)</sub></p>
 <!-- stats:end -->
